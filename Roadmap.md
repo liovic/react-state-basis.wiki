@@ -12,6 +12,8 @@ Pairs become edges. A click with three targets is one event, not three chains.
 
 **0.6.6** — Hits are overlap rarity + a 65% floor, not cosine > 0.88. Cosine is display-only.
 
+**0.6.10** — SWC plugin for Next.js. Same hook labeling as the Babel plugin, ported to Rust. Webpack only for now - Turbopack doesn't support SWC wasm plugins yet.
+
 ## Next
 
 **0.7** — Improve detection of derived vs independent state.
